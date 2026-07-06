@@ -21,39 +21,7 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
-        with:
-          # 【追加】変更されたファイルを検知するため、履歴を全て取得します
-          fetch-depth: 0 
 
-      # 【追加】cv_data.json に差分があるかチェック
-      - name: Check if cv_data.json changed
-        id: changed-files
-        uses: tj-actions/changed-files@v44
-        with:
-          files: cv_data.json
-
-      # 【追加】Python環境のセットアップ
-      - name: Setup Python
-        uses: actions/setup-python@v5
-        with:
-          python-version: '3.10'
-
-      # 【追加】必要なライブラリのインストール
-      - name: Install dependencies
-        run: pip install requests
-
-      # 【追加】Researchmapの更新（cv_data.jsonが変更された時のみ実行）
-      - name: Update Researchmap
-        if: steps.changed-files.outputs.any_changed == 'true'
-        env:
-          RM_API_TOKEN: ${{ secrets.RM_API_TOKEN }}
-        run: python update_researchmap.py
-
-      # 【追加】Markdownの生成（Jekyllのビルド前に常に実行し、最新のMDを生成しておく）
-      - name: Generate CV Markdown
-        run: python generate_md.py
-
-      # --- ここから下は既存のフローと同じ ---
       - name: Setup Pages
         uses: actions/configure-pages@v5
 
