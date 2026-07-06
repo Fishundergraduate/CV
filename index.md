@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Curriculum Vitae
+title: 履歴書 / Curriculum Vitae
 ---
 [English Version CV](index_en.md) is Available
 # 履歴書
@@ -50,6 +50,7 @@ LinkedIn: [鈴木敬将](https://www.linkedin.com/in/%E6%95%AC%E5%B0%86-%E9%88%B
 
 |期間|機関|事業内容|職名|
 |:---|:---|:---:|:---:|
+|2026年 6月 - 2026年 8月|東京科学大学|応用実践データサイエンス|TA|
 |2025年10月 - 2026年 3月|東京科学大学|DSAI機構|TA|
 |2025年 6月 - 2025年 8月|東京科学大学|応用実践データサイエンス|TA|
 |2024年 9月 - 2024年 9月|東京工業大学|基盤データサイエンス|TA|
@@ -76,6 +77,7 @@ LinkedIn: [鈴木敬将](https://www.linkedin.com/in/%E6%95%AC%E5%B0%86-%E9%88%B
 - <u>鈴木敬将</u>, Development of a de novo molecular generative model using decoupled setting in multi-objective Bayesian optimization, 第17回CBI若手の会講演会, オンライン, 2026年2月27日
 
 ### 口頭発表(☆査読あり)
+- <u>鈴木敬将</u>, 安尾信明, 関嶋政和, 「立体構造を考慮した結合親和性評価に基づくグラフベース分子生成手法」，情報処理学会第85回バイオ情報学研究会, 沖縄先端科学技術大学院大学, 2026年7月6日
 - <u>T. Suzuki</u>, Ma Dian, N. Yasuo, M. Sekijima, "De novo molecular generator with pareto multiobjective Monte Calro tree search", Pacifichem2025, Hawaii Convention Center, 17th Dec. 2025
 - ☆<u>T. Suzuki</u>, N. Yasuo, M. Sekijima, "Multiobjective molecular generative model with the decoupled setting in multiobjective Bayesian optimization", Asia-Pacific Bioinformatics Conference 2025, Jinling Resort Nanjing, 20th Sep. 2025
 - <u>鈴木敬将</u>, 安尾信明, 関嶋政和, 「多目的ベイズ最適化における分離評価を適用した分子最適化手法の開発」, 情報処理学会第82回バイオ情報学研究発表会, 琉球大学, 2025年6月23日

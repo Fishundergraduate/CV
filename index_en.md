@@ -52,6 +52,7 @@ of Materials and Informatics(TAC-MI), Tokyo Institute of Technology
 
 |期間|機関|事業内容|職名|
 |:---|:---|:---:|:---:|
+|Jun. 2026 - Aug. 2026|Science Tokyo|Applied Practical Data Science and Artificial Intelligence|TA|
 |Oct. 2025 - Mar. 2026|Science Tokyo|DSAI org.|TA|
 |Jun. 2025 - Aug. 2025|Science Tokyo|Applied Practical Data Science and Artificial Intelligence|TA|
 |Sep. 2024 - Sep. 2024|Tokyo Tech|Fundamental Data Science and Artificial Intelligence|TA|
@@ -77,6 +78,7 @@ of Materials and Informatics(TAC-MI), Tokyo Institute of Technology
 - <u>鈴木敬将</u>, Development of a de novo molecular generative model using decoupled setting in multi-objective Bayesian optimization, 第17回CBI若手の会講演会, Online, 2026年2月27日
 
 ### Oral Presentation (☆Peer reviewed)
+- <u>鈴木敬将</u>, 安尾信明, 関嶋政和, 「立体構造を考慮した結合親和性評価に基づくグラフベース分子生成手法」，情報処理学会第85回バイオ情報学研究会, 沖縄先端科学技術大学院大学, 2026年7月6日
 - <u>T. Suzuki</u>, Ma Dian, N. Yasuo, M. Sekijima, "De novo molecular generator with pareto multiobjective Monte Calro tree search", Pacifichem2025, Hawaii Convention Center, 17th Dec. 2025
 - ☆<u>T. Suzuki</u>, N. Yasuo, M. Sekijima, "Multiobjective molecular generative model with the decoupled setting in multiobjective Bayesian optimization", Asia-Pacific Bioinformatics Conference 2025, Jinling Resort Nanjing, 20th Sep. 2025
 - <u>鈴木敬将</u>，安尾信明，関嶋政和，「多目的ベイズ最適化における分離評価による分子最適化手法の構築」，情報処理学会第87回全国大会，立命館大学，2025年3月13日
