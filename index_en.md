@@ -48,10 +48,16 @@ of Materials and Informatics(TAC-MI), Tokyo Institute of Technology
 - Oct. 2023　[#LLM創薬チャレンジ](https://twitter.com/hashtag/LLM%E5%89%B5%E8%96%AC%E3%83%81%E3%83%A3%E3%83%AC%E3%83%B3%E3%82%B8?src=hashtag_click)　(Drug Discovery Contest using Large Linguistic Models) 3rd.
 - Mar. 2023 Student Encouragement Award of IPSJ National Convention, The 85th National Convention of IPSJ
 
+## Certifications
+
+- Sep. 2026 Certified in the University-wide Education Program in Data Science and Artificial Intelligence (Teaching Fellow), Institute of Science Tokyo ([Open Badge](https://wallet.openbadge.net/public/credential/2e374d73-5326-85e4-9417-01a0b316f125))
+- Mar. 2026 Certified in the University-wide Education Program in Data Science and Artificial Intelligence (Expert Level Plus), Institute of Science Tokyo ([Open Badge](https://wallet.openbadge.net/public/credential/243d79a3-e3e9-8fdd-9c0c-019d1db166a4))
+
 ## Teaching
 
 |期間|機関|事業内容|職名|
 |:---|:---|:---:|:---:|
+|Oct. 2026 | Okinawa Pref. | Project to Utilize the Health and Medical Data Science Talent Development Program| Lecturer|
 |Jun. 2026 - Aug. 2026|Science Tokyo|Applied Practical Data Science and Artificial Intelligence|TA|
 |Oct. 2025 - Mar. 2026|Science Tokyo|DSAI org.|TA|
 |Jun. 2025 - Aug. 2025|Science Tokyo|Applied Practical Data Science and Artificial Intelligence|TA|
