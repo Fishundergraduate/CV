@@ -37,6 +37,7 @@ of Materials and Informatics(TAC-MI), Tokyo Institute of Technology
 ## Publications
 
 ### Papers
+- <u>T. Suzuki</u>, M. Sako, N. Yasuo, M. Sekijima, "Goblet: An Open-Source Graph-Based Molecular Optimization Framework Guided by Boltz-2-Predicted Binding Affinity＂,Molecules, ([Link](https://doi.org/10.3390/molecules31234382))
 - <u>T. Suzuki</u>, D. Ma, Yasuo N., Sekijijma M., "Mothra: Multi-objective de novo Molecular Generation using Monte Carlo Tree Search", Journal of Chemical Information and Modeling, ([Link](https://pubs.acs.org/doi/full/10.1021/acs.jcim.4c00759))
 - Erikawa D., Yasuo N., <u>Suzuki T.</u>, Nakamura S., Sekijima M.,"Gargoyles: An Open Source Graph-based molecular optimization method based on Deep Reinforcement Learning",ACS Omega ([Link](https://pubs.acs.org/doi/10.1021/acsomega.3c05430)) 
 - K. Murakumo, N. Yoshikawa, K. Rikimaru, S. Nakamura, K. Furui, <u>T. Suzuki</u>, H. Yamasaki, Y. Nishigaya, Y. Takagi, M. Ohue,"LLM Drug Discovery Challenge: A Contest as a Feasibility Study on the Utilization of Large Language Models in Medicinal Chemistry", NeurIPS 2023 AI4Mat workshop, ([Link](https://openreview.net/forum?id=kjUylvko18))
@@ -84,6 +85,7 @@ of Materials and Informatics(TAC-MI), Tokyo Institute of Technology
 - <u>鈴木敬将</u>, Development of a de novo molecular generative model using decoupled setting in multi-objective Bayesian optimization, 第17回CBI若手の会講演会, Online, 2026年2月27日
 
 ### Oral Presentation (☆Peer reviewed)
+- <u>T. Suzuki </u>, K. Otsuka, N. Yasuo, M. Sekijima, "Development of Graph based molecular optimization model using multi objective Monte Carlo tree search", CBI学会2026年大会, タワーホール船堀, 2026年10月28日
 - <u>鈴木敬将</u>, 安尾信明, 関嶋政和, 「立体構造を考慮した結合親和性評価に基づくグラフベース分子生成手法」，情報処理学会第85回バイオ情報学研究会, 沖縄先端科学技術大学院大学, 2026年7月6日
 - <u>T. Suzuki</u>, Ma Dian, N. Yasuo, M. Sekijima, "De novo molecular generator with pareto multiobjective Monte Calro tree search", Pacifichem2025, Hawaii Convention Center, 17th Dec. 2025
 - ☆<u>T. Suzuki</u>, N. Yasuo, M. Sekijima, "Multiobjective molecular generative model with the decoupled setting in multiobjective Bayesian optimization", Asia-Pacific Bioinformatics Conference 2025, Jinling Resort Nanjing, 20th Sep. 2025
