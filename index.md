@@ -3,6 +3,9 @@ layout: default
 title: Curriculum Vitae
 ---
 [English Version CV](index_en.md) is Available
+
+<p class="pdf-download"><a href="index.pdf">PDF版をダウンロード</a></p>
+
 # 履歴書
 
 鈴木 敬将 (Suzuki Takamasa)

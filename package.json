@@ -1,0 +1,10 @@
+{
+  "name": "takamasa-suzuki-cv",
+  "private": true,
+  "scripts": {
+    "build:pdf": "md-to-pdf --config-file .github/pdf/config.cjs index.md index_en.md"
+  },
+  "devDependencies": {
+    "md-to-pdf": "5.2.5"
+  }
+}

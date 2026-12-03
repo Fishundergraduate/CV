@@ -1,2 +1,8 @@
 *private*.md
 .private/*
+/node_modules/
+/index.pdf
+/index_en.pdf
+/_site/
+/tmp/
+/output/

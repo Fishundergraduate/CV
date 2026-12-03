@@ -10,3 +10,10 @@ kramdown:
   syntax_highlighter: rouge
   
 theme: jekyll-theme-midnight
+
+exclude:
+  - node_modules
+  - package.json
+  - package-lock.json
+  - tmp
+  - output
